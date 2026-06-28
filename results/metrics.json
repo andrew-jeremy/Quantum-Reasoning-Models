@@ -1,0 +1,68 @@
+{
+  "distmult": {
+    "train": {
+      "auc_pr": 0.9999299719887953,
+      "accuracy": 0.9957983193277311,
+      "consistency": 0.8333333333333334,
+      "loss": 0.010606090538203716
+    },
+    "valid": {
+      "auc_pr": 0.6662745098039216,
+      "accuracy": 0.65,
+      "consistency": 0.6,
+      "loss": 0.8288567662239075
+    },
+    "test": {
+      "auc_pr": 0.6068171723357482,
+      "accuracy": 0.6071428571428571,
+      "consistency": 1.0,
+      "loss": 0.9264711737632751
+    }
+  },
+  "gcn": {
+    "train": {
+      "auc_pr": 0.9999299719887955,
+      "accuracy": 0.9957983193277311,
+      "consistency": 0.813953488372093,
+      "loss": 0.005910130683332682
+    },
+    "valid": {
+      "auc_pr": 0.8374531024531024,
+      "accuracy": 0.65,
+      "consistency": 0.8333333333333334,
+      "loss": 2.554138422012329
+    },
+    "test": {
+      "auc_pr": 0.7724568615324917,
+      "accuracy": 0.7142857142857143,
+      "consistency": 0.75,
+      "loss": 6.608168601989746
+    }
+  },
+  "qdkg": {
+    "train": {
+      "auc_pr": 1.0,
+      "accuracy": 1.0,
+      "consistency": 0.813953488372093,
+      "loss": 0.023518003523349762
+    },
+    "valid": {
+      "auc_pr": 0.8243484211866564,
+      "accuracy": 0.65,
+      "consistency": 0.8888888888888888,
+      "loss": 1.4226460456848145
+    },
+    "test": {
+      "auc_pr": 0.9503178194354664,
+      "accuracy": 0.8571428571428571,
+      "consistency": 1.0,
+      "loss": 0.5785261988639832
+    }
+  },
+  "_config": {
+    "epochs": 80,
+    "noise": 0.1,
+    "seed": 7,
+    "benchmark": "Countries-style S3 transitivity"
+  }
+}
